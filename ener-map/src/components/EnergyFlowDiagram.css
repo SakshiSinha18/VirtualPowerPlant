@@ -1,0 +1,13 @@
+.energy-flow-dot {
+  position: absolute;
+  animation-name: move-dot;
+}
+
+@keyframes move-dot {
+  0% {
+    transform: translate(var(--x1, 0)px, var(--y1, 0)px);
+  }
+  100% {
+    transform: translate(var(--x2, 0)px, var(--y2, 0)px);
+  }
+}

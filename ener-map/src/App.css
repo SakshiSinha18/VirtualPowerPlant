@@ -1,0 +1,80 @@
+/* Global soft modern styles */
+html, body, #root {
+  background: #f3fcf7 !important;
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #1a3a2a;
+  letter-spacing: 0.01em;
+  transition: background 0.3s;
+}
+
+main, .main-content, .MuiPaper-root, .card, .dashboard-section {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(67,206,162,0.07), 0 1.5px 0 #e0f7fa;
+  padding: 24px;
+  margin: 18px 0;
+  transition: box-shadow 0.2s;
+}
+
+a, .App-link {
+  color: #00796b;
+  text-decoration: none;
+  transition: color 0.18s;
+}
+a:hover, .App-link:hover {
+  color: #43cea2;
+  text-decoration: underline;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  background: #e0f7fa;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #b2dfdb;
+  border-radius: 8px;
+}
+html, body, #root {
+  background: #f3fcf7 !important;
+  min-height: 100vh;
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

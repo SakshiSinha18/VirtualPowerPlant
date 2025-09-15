@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is EnerMap?",
+    "answer": "EnerMap is a modern dashboard for visualizing energy demand, forecasting, and simulating Virtual Power Plant (VPP) operations across Indian cities."
+  },
+  {
+    "question": "How does the VPP Simulation work?",
+    "answer": "The VPP Simulation page shows the flow of energy from Renewables (DER) and BESS to the VPP, and then to the Grid and Data Center. You can select a city to see dynamic, real-time-like changes in energy status and prompts."
+  },
+  {
+    "question": "What do the different nodes represent?",
+    "answer": "Nodes represent key parts of the energy system: DER (solar and wind renewables), BESS (battery storage), VPP (virtual power plant aggregator), Grid (utility grid), and Data Center (energy consumer)."
+  },
+  {
+    "question": "How do I interpret the live data and prompts?",
+    "answer": "Each node displays live data (like output, charge, demand) and a prompt describing its current state, such as charging, dispatching, or idle. These update automatically to simulate real-world operation."
+  },
+  {
+    "question": "How is demand forecasted?",
+    "answer": "The Demand Forecast section uses monthly data (in MW) for each city, visualized in tables and graphs, to help plan for peak demand periods."
+  },
+  {
+    "question": "What is the Location Recommender?",
+    "answer": "The Location Recommender suggests optimal regions for new data centers based on renewable feasibility, ROI, environmental impact, and infrastructure readiness."
+  },
+  {
+    "question": "Can I see how energy flows between components?",
+    "answer": "Yes, the simulation layout visually separates Renewables, BESS, VPP, Grid, and Data Center, showing their relationships and current status."
+  },
+  {
+    "question": "What units are used in the dashboard?",
+    "answer": "All energy and demand values are shown in MW (megawatts) for consistency and clarity."
+  }
+]
